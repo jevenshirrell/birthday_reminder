@@ -4,7 +4,7 @@ const people = [
     { id:3, name:'Priya Patel', age:16 },
     { id:4, name:'Jordan Lee', age:17 },
     { id:5, name:'Sam Rivera', age:18 },
-    { id:6, name:'Jon Keith', age:19 }
+    { id:6, name:'Jon Keith', age:29 }
 ]
 
 export default people
